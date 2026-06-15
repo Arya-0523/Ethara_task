@@ -1,0 +1,83 @@
+SCOPE OF WORK
+=============
+Project  : EdgeRush Online Gaming Website (Fenrir)
+Budget   : $50 – $100
+Category : Web Development
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+IN SCOPE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. PAGES & SCREENS
+   - Home / Landing Page
+       * Hero section with game title, tagline, and CTA (Download Now / Play Trailer)
+       * Embedded gameplay trailer (YouTube embed or MP4)
+       * Feature highlights section (3–4 key game mechanics)
+       * Milestone visual showcase (colour phases and speed ramp)
+       * Footer with studio name, copyright, and social links
+
+   - About the Game Page
+       * Game description aligned with PRD Section 1 (Project Overview)
+       * Screenshot gallery (minimum 4 images)
+       * Platform badges (Android, Windows)
+
+   - Download Page
+       * Download button for EdgeRush_v1.0.apk (Android)
+       * Download button for EdgeRush_Windows_v1.0.zip (Windows)
+       * System requirements for both platforms
+       * Installation instructions (brief)
+
+   - Leaderboard Page
+       * Top 50 scores table: Rank, Player Name, Score, Date
+       * Real-time or near-real-time refresh (polling every 30 seconds)
+       * "New Best" badge indicator for the top entry
+
+   - How to Play Page
+       * Three illustrated instruction steps matching in-game overlay
+       * Animated direction-change illustration (GIF or CSS animation)
+
+   - Contact / Support Page
+       * Bug report form: Name, Email, Platform, Description, Submit
+       * Studio email address and social media links
+
+2. DESIGN
+   - Responsive layout for Desktop (1080px+), Tablet (768px), and Mobile (375px+)
+   - Dark theme with game colour palette:
+       Phase 1 Blue   #378ADD
+       Phase 2 Purple #7F77DD
+       Phase 3 Amber  #BA7517
+       Phase 4 Coral  #D85A30
+   - Typography via Google Fonts (heading + body pair)
+   - Consistent button styles and hover states
+   - Smooth scroll and basic CSS transitions
+
+3. FUNCTIONALITY
+   - Navigation bar with mobile hamburger menu
+   - Leaderboard data fetched from a REST API endpoint (JSON)
+   - Contact form with client-side validation (required fields, email format)
+   - Download click tracking (console log or simple analytics event)
+   - Accessible markup (alt text, ARIA labels, keyboard navigation)
+
+4. TECHNICAL DELIVERABLES
+   - Static front-end codebase (HTML + CSS + JavaScript) OR React SPA
+   - Leaderboard API (Node.js/Express + JSON file or simple DB)
+   - README with setup and deployment instructions
+   - Deployment to a free hosting platform (Vercel, Netlify, or GitHub Pages)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+OUT OF SCOPE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+- User authentication, login, or account management
+- In-browser playable version of the EdgeRush game
+- Payment gateway or in-app purchase system
+- Admin dashboard for score moderation
+- Email newsletter subscription backend
+- Multi-language (i18n) support
+- Native mobile application for the website
+- Custom domain purchase or SSL certificate provisioning
+- Unity WebGL build or game embedding
+- Server-side rendering (SSR) or Next.js framework
+- Automated testing suite (unit, integration, or E2E)
+- Third-party analytics integration (Google Analytics, Mixpanel, etc.)
+- Game source code or Unity project files

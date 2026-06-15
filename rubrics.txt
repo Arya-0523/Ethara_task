@@ -1,0 +1,203 @@
+RUBRICS
+=======
+Project  : EdgeRush Online Gaming Website (Fenrir)
+Category : Web Development
+Budget   : $50 – $100 (Medium-Low)
+Total    : 100 Points
+
+Focus areas at this budget tier: core functionality, requirement completion,
+and acceptable user experience. Scalability and advanced architecture are
+not expected.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+1. INSTRUCTION FOLLOWING                         [20 Points]
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Measures adherence to the implementation requirements defined in instructions.md.
+
+Full (18–20 pts)
+  - All six pages are present and match required content.
+  - Colour palette values (#378ADD, #7F77DD, #BA7517, #D85A30) used correctly.
+  - Download page shows correct filenames (EdgeRush_v1.0.apk / EdgeRush_Windows_v1.0.zip).
+  - Leaderboard auto-refreshes every 30 seconds.
+  - Leaderboard API implements GET and POST endpoints as specified.
+  - Contact form includes all five required fields.
+
+Partial (10–17 pts)
+  - One or two pages missing or significantly incomplete.
+  - Minor deviations from colour spec or filename conventions.
+  - Leaderboard refresh present but interval differs from 30 seconds.
+
+Minimal (1–9 pts)
+  - Three or more pages missing.
+  - Core requirements largely ignored or misunderstood.
+
+None (0 pts)
+  - Submission does not match the project brief at all.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2. FEATURE COMPLETENESS                          [20 Points]
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Measures whether all ten deliverables (D-W01 through D-W10) are present and functional.
+
+Full (18–20 pts)
+  - All 10 deliverables submitted and working.
+  - No deliverable is partial or placeholder-only.
+
+Partial (10–17 pts)
+  - 7–9 deliverables complete; remainder partially done.
+  - Leaderboard page exists but API is absent or mocked.
+
+Minimal (1–9 pts)
+  - Fewer than 7 deliverables complete.
+  - Critical path (Home → Download → Leaderboard) broken.
+
+None (0 pts)
+  - Fewer than 3 deliverables submitted.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+3. UI / UX QUALITY                               [20 Points]
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Measures design quality and usability of the website.
+
+Full (18–20 pts)
+  - Dark theme applied consistently across all pages.
+  - Phase colour swatches displayed correctly on the Home page.
+  - Milestone showcase section is visually clear and labelled.
+  - Navigation sticky, accessible, and collapses on mobile.
+  - Buttons have visible hover and focus states.
+  - No Lorem ipsum or placeholder content visible.
+  - Smooth scroll enabled globally.
+
+Partial (10–17 pts)
+  - Theme mostly applied but inconsistent on 1–2 pages.
+  - Hover states missing on some interactive elements.
+  - Minor spacing or alignment issues on mobile.
+
+Minimal (1–9 pts)
+  - No coherent visual theme applied.
+  - Design feels unfinished or uses default browser styles.
+
+None (0 pts)
+  - No UI delivered.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+4. TECHNICAL QUALITY                             [15 Points]
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Measures code organisation and correctness.
+
+Full (13–15 pts)
+  - Folder structure matches or reasonably follows instructions.md spec.
+  - No console errors on any page.
+  - API returns correct HTTP status codes (200, 201, 400).
+  - Input validation present on both API and contact form.
+  - Code is readable with consistent formatting.
+
+Partial (7–12 pts)
+  - Minor console warnings or non-critical errors present.
+  - API missing one status code or one validation check.
+  - Folder structure partially organised.
+
+Minimal (1–6 pts)
+  - Significant console errors or broken functionality.
+  - No validation on API or form.
+
+None (0 pts)
+  - Code does not run or is not submitted.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+5. PERFORMANCE                                   [10 Points]
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Measures page speed and optimisation.
+
+Full (9–10 pts)
+  - Lighthouse Performance score >= 70 on desktop.
+  - Images compressed (WebP or PNG under 200 KB each).
+  - Leaderboard poll pauses when tab is not visible.
+
+Partial (5–8 pts)
+  - Lighthouse score 50–69.
+  - Images uncompressed but page still loads within 5 seconds.
+  - Leaderboard poll does not check visibility state.
+
+Minimal (1–4 pts)
+  - Lighthouse score below 50 or page takes more than 8 seconds to load.
+
+None (0 pts)
+  - Page fails to load.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+6. DOCUMENTATION                                 [5 Points]
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Measures clarity of the README and setup instructions.
+
+Full (5 pts)
+  - README includes: project description, local setup steps, env variables,
+    deployment instructions, and live URL.
+
+Partial (2–4 pts)
+  - README present but missing deployment steps or live URL.
+
+None (0–1 pts)
+  - No README or README is empty/placeholder.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+7. DEPLOYMENT & BUILD QUALITY                    [5 Points]
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Measures readiness and accessibility of the final submission.
+
+Full (5 pts)
+  - Live URL provided and accessible without login.
+  - All pages load on the live URL without 404 or 500 errors.
+  - GitHub repository is public.
+
+Partial (2–4 pts)
+  - Live URL provided but one page returns an error.
+  - GitHub repository is public but deployment is absent.
+
+None (0–1 pts)
+  - No live URL. No public repository.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+8. EDGE CASE HANDLING                            [5 Points]
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Measures robustness against unexpected inputs and states.
+
+Full (5 pts)
+  - Leaderboard shows a friendly empty state when scores list is empty.
+  - API returns 400 with descriptive message for invalid score submissions.
+  - Contact form shows per-field error messages (not just a generic alert).
+  - Broken or missing trailer video does not crash the Home page.
+
+Partial (2–4 pts)
+  - 2–3 of the above cases handled.
+
+None (0–1 pts)
+  - No edge case handling present.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SCORE SUMMARY
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Category                     Max Points
+-----------------------------  ----------
+1. Instruction Following           20
+2. Feature Completeness            20
+3. UI / UX Quality                 20
+4. Technical Quality               15
+5. Performance                     10
+6. Documentation                    5
+7. Deployment & Build Quality       5
+8. Edge Case Handling               5
+-----------------------------  ----------
+TOTAL                             100
+
+PASSING THRESHOLD: 60 / 100
+EXCELLENT THRESHOLD: 85 / 100

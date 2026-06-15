@@ -1,0 +1,41 @@
+PROJECT OVERVIEW
+================
+Project Name   : EdgeRush Online Gaming Website
+Project Code   : Fenrir
+Category       : Web Development
+Studio         : Forge & Frame Studios
+Budget Range   : $50 – $100
+
+PURPOSE
+-------
+The EdgeRush Online Gaming Website is a web-based platform built to support and
+promote the EdgeRush casual arcade game. The website serves as the public-facing
+home for the game, providing visitors with product information, gameplay previews,
+download links for Android and Windows builds, and a live leaderboard showcasing
+top player scores.
+
+PRODUCT SUMMARY
+---------------
+EdgeRush is a single-player casual arcade game in which a ball rolls automatically
+along a narrow isometric tile path. The player taps (Android) or clicks/presses
+Space (Windows PC) to switch the ball between two diagonal directions. Missing
+the path edge ends the game instantly. Diamonds collected along the path score
+points and trigger progressive visual and speed changes at every 50-diamond
+milestone. The game has no fixed endpoint and ends only when the ball falls off
+the path. The website wraps this game experience in a marketing and community hub.
+
+TARGET AUDIENCE
+---------------
+- Casual mobile and PC gamers aged 13 and above
+- Indie game enthusiasts and followers of Forge & Frame Studios
+- Players who want to track high scores and compete via leaderboards
+- Journalists and influencers covering indie games
+
+CORE FUNCTIONALITY
+------------------
+1. Landing / Home Page     – Hero section with game trailer, tagline, and CTA buttons
+2. About the Game Page     – Gameplay description, feature highlights, and screenshots
+3. Download Page           – Links to EdgeRush_v1.0.apk (Android) and EdgeRush_Windows_v1.0.zip
+4. Leaderboard Page        – Top 50 all-time scores, refreshed in real time
+5. How to Play Page        – Illustrated step-by-step guide matching the in-game overlay
+6. Contact / Support Page  – Bug report form and studio contact details
